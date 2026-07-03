@@ -1,0 +1,4 @@
+question = input("今日一番印象に残った出来事は？\n> ")
+reason = input("なぜそう思いましたか？\n> ")
+
+print("保存しました。")
